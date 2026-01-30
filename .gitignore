@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 项目特定 - 运行时生成的文件
+.crawler_progress.json
+directory_structure.json
+download_links.json
+
+# 本地数据目录（运行时生成）
+根目录/
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+temp/

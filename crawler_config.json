@@ -1,0 +1,16 @@
+{
+  "base_url": "https://download.yblhdf.com/0:/",
+  "max_depth": 2,
+  "headless": false,
+  "output_file": "directory_structure.json",
+  "debug": true,
+  "comment": "max_depth=2 表示从根目录算起扫描到第三层（0=根, 1=一级, 2=二级）",
+  "folder_whitelist": [],
+  "max_root_folders": null,
+  "resume_from": null,
+  "save_progress": true,
+  "progress_file": ".crawler_progress.json",
+  "create_local_structure": true,
+  "local_root_dir": "根目录",
+  "skip_existing_files": true
+}
